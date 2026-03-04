@@ -25,7 +25,7 @@ I am an ambitious MBO 4 Software Developer student with a strong interest in Ful
 - PHP (OOP)  
 - Laravel  
 - React Native
-- Phython(basic)
+- Python(basic)
 
 ### 🗄️ Databases
 - MySQL  
