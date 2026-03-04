@@ -114,11 +114,4 @@ An informational website created to inform parents about school events and gener
 🔗 LinkedIn: https://www.linkedin.com/in/yusufbakialtunay/ 
 
 ---
-
-## 📊 GitHub Stats
-
-![Yusuf's GitHub stats](https://github-readme-stats.vercel.app/api?username=YusufBakiAltunay&show_icons=true&theme=tokyonight)
-
----
-
 ⭐ Always building. Always learning.
